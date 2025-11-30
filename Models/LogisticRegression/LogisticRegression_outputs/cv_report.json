@@ -1,0 +1,55 @@
+{
+  "cv_accuracy_mean": 0.7561332095503344,
+  "cv_accuracy_folds": [
+    0.755695208169678,
+    0.7573785209291887,
+    0.7524408035012905,
+    0.7631874298540965,
+    0.7519640852974186
+  ],
+  "cv_f1_mean": 0.6799102882616016,
+  "cv_f1_folds": [
+    0.6808385867174901,
+    0.6805555555555556,
+    0.673281990521327,
+    0.6873147599288678,
+    0.677560548584768
+  ],
+  "cv_auc_mean": 0.839432744951677,
+  "cv_auc_folds": [
+    0.8378194865087093,
+    0.8394281148071998,
+    0.8361884672453266,
+    0.8482076408227741,
+    0.8355200153743751
+  ],
+  "features_used": [
+    "sex_1",
+    "hemoglobin_level_1",
+    "ggt_enzyme_level_1",
+    "alt_enzyme_level_ast_enzyme_level_ggt_enzyme_level_3",
+    "waist_circumference_cm_triglycerides_fasting_glucose",
+    "triglycerides_1",
+    "log_1_fasting_glucose_triglycerides_2",
+    "serum_creatinine_1",
+    "waist_circumference_cm_1",
+    "alt_enzyme_level_1",
+    "hdl_cholesterol_1",
+    "age_group_1",
+    "safe_div_total_cholesterol_hdl_cholesterol",
+    "safe_div_alt_enzyme_level_ast_enzyme_level",
+    "safe_div_fasting_glucose_hemoglobin_level",
+    "bp_diastolic_1",
+    "safe_div_weight_kg_height_cm_100_2",
+    "dental_cavity_status_1",
+    "ast_enzyme_level_1",
+    "2_bp_diastolic_bp_systolic_3",
+    "fasting_glucose_1",
+    "tartar_presence_1",
+    "vision_left_vision_right_2",
+    "safe_div_ldl_cholesterol_hdl_cholesterol",
+    "age_group_waist_circumference_cm"
+  ],
+  "n_splits": 5,
+  "model": "LogisticRegression_default"
+}

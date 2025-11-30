@@ -1,0 +1,52 @@
+{
+  "cv_accuracy_mean": 0.778225258123531,
+  "cv_accuracy_folds": [
+    0.7784026996625422,
+    0.7818652266846664,
+    0.7780402744965688,
+    0.7757903026212173,
+    0.7770277871526606
+  ],
+  "cv_f1_mean": 0.7051586224474272,
+  "cv_f1_folds": [
+    0.7102941176470589,
+    0.7072323720368413,
+    0.7004706239562776,
+    0.7015126553841545,
+    0.7062833432128038
+  ],
+  "cv_auc_mean": 0.8621065237635982,
+  "cv_auc_folds": [
+    0.8618195003541673,
+    0.8653615790384169,
+    0.859325139481905,
+    0.8612726695865989,
+    0.8627537303569031
+  ],
+  "features_used": [
+    "sex_1",
+    "hemoglobin_level_1",
+    "bmi",
+    "weight_kg_1",
+    "triglycerides_1",
+    "ggt_enzyme_level_1",
+    "serum_creatinine_1",
+    "waist_circumference_cm_1",
+    "hdl_cholesterol_1",
+    "age_group_1",
+    "bp_diastolic_1",
+    "dental_cavity_status_1",
+    "fasting_glucose_1",
+    "tartar_presence_1",
+    "alt_enzyme_level_1",
+    "bp_systolic_1",
+    "average_hearing_1",
+    "ast_enzyme_level_1",
+    "ldl_cholesterol_1",
+    "total_cholesterol_1",
+    "average_eyesight_1",
+    "urine_protein_level_1"
+  ],
+  "n_splits": 5,
+  "model": "XGBoost_tuned"
+}

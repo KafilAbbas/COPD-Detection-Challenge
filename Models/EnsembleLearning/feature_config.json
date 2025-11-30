@@ -1,0 +1,155 @@
+{
+  "feature_count": 25,
+  "features": [
+    {
+      "id": 1,
+      "expression": "sex",
+      "preprocessing": "standard",
+      "correlation": 0.510569
+    },
+    {
+      "id": 2,
+      "expression": "hemoglobin_level",
+      "preprocessing": "standard",
+      "correlation": 0.40228
+    },
+    {
+      "id": 3,
+      "expression": "ggt_enzyme_level",
+      "preprocessing": "log",
+      "correlation": 0.359065
+    },
+    {
+      "id": 4,
+      "expression": "(alt_enzyme_level + ast_enzyme_level + ggt_enzyme_level) / 3",
+      "preprocessing": "log",
+      "correlation": 0.291601
+    },
+    {
+      "id": 5,
+      "expression": "waist_circumference_cm + triglycerides + fasting_glucose",
+      "preprocessing": "robust",
+      "correlation": 0.26829
+    },
+    {
+      "id": 6,
+      "expression": "triglycerides",
+      "preprocessing": "log",
+      "correlation": 0.260046
+    },
+    {
+      "id": 7,
+      "expression": "log(1 + fasting_glucose * triglycerides / 2)",
+      "preprocessing": "standard",
+      "correlation": 0.259951
+    },
+    {
+      "id": 8,
+      "expression": "serum_creatinine",
+      "preprocessing": "robust",
+      "correlation": 0.22558
+    },
+    {
+      "id": 9,
+      "expression": "log(1 + waist_circumference_cm * weight_kg)",
+      "preprocessing": "standard",
+      "correlation": 0.225048
+    },
+    {
+      "id": 10,
+      "expression": "age_group",
+      "preprocessing": "standard",
+      "correlation": 0.221766
+    },
+    {
+      "id": 11,
+      "expression": "fasting_glucose",
+      "preprocessing": "log",
+      "correlation": 0.218506
+    },
+    {
+      "id": 12,
+      "expression": "waist_circumference_cm",
+      "preprocessing": "standard",
+      "correlation": 0.204819
+    },
+    {
+      "id": 13,
+      "expression": "alt_enzyme_level",
+      "preprocessing": "log",
+      "correlation": 0.188569
+    },
+    {
+      "id": 14,
+      "expression": "weight_kg",
+      "preprocessing": "standard",
+      "correlation": 0.176612
+    },
+    {
+      "id": 15,
+      "expression": "ast_enzyme_level",
+      "preprocessing": "log",
+      "correlation": 0.175677
+    },
+    {
+      "id": 16,
+      "expression": "urine_protein_level",
+      "preprocessing": "standard",
+      "correlation": 0.170395
+    },
+    {
+      "id": 17,
+      "expression": "total_cholesterol",
+      "preprocessing": "standard",
+      "correlation": 0.138896
+    },
+    {
+      "id": 18,
+      "expression": "bp_systolic",
+      "preprocessing": "standard",
+      "correlation": 0.138659
+    },
+    {
+      "id": 19,
+      "expression": "ldl_cholesterol",
+      "preprocessing": "standard",
+      "correlation": 0.120116
+    },
+    {
+      "id": 20,
+      "expression": "bp_diastolic",
+      "preprocessing": "standard",
+      "correlation": 0.113673
+    },
+    {
+      "id": 21,
+      "expression": "hdl_cholesterol",
+      "preprocessing": "standard",
+      "correlation": 0.094982
+    },
+    {
+      "id": 22,
+      "expression": "hearing_left",
+      "preprocessing": "standard",
+      "correlation": 0.086638
+    },
+    {
+      "id": 23,
+      "expression": "vision_left",
+      "preprocessing": "standard",
+      "correlation": 0.078049
+    },
+    {
+      "id": 24,
+      "expression": "vision_right",
+      "preprocessing": "standard",
+      "correlation": 0.076913
+    },
+    {
+      "id": 25,
+      "expression": "height_cm",
+      "preprocessing": "standard",
+      "correlation": 0.075655
+    }
+  ]
+}

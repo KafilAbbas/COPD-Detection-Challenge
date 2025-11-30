@@ -1,0 +1,54 @@
+{
+  "cv_accuracy_mean": 0.7642748496927229,
+  "cv_accuracy_folds": [
+    0.7655085734805638,
+    0.7681120387826555,
+    0.766564912910756,
+    0.7639612138624529,
+    0.7572275094271862
+  ],
+  "cv_f1_mean": 0.6853140375600775,
+  "cv_f1_folds": [
+    0.6866602687140115,
+    0.6907697833113852,
+    0.6766973389704054,
+    0.6837483459641526,
+    0.6886944508404329
+  ],
+  "cv_auc_mean": 0.8466182917703776,
+  "cv_auc_folds": [
+    0.8456614536814367,
+    0.8502609767939173,
+    0.851260877711621,
+    0.8448843415502503,
+    0.8410238091146625
+  ],
+  "features_used": [
+    "sex_1",
+    "hemoglobin_level_1",
+    "height_cm_1",
+    "weight_kg_1",
+    "triglycerides_1",
+    "ggt_enzyme_level_1",
+    "serum_creatinine_1",
+    "waist_circumference_cm_1",
+    "hdl_cholesterol_1",
+    "age_group_1",
+    "bp_diastolic_1",
+    "dental_cavity_status_1",
+    "fasting_glucose_1",
+    "tartar_presence_1",
+    "alt_enzyme_level_1",
+    "bp_systolic_1",
+    "vision_right_1",
+    "vision_left_1",
+    "ast_enzyme_level_1",
+    "ldl_cholesterol_1",
+    "total_cholesterol_1",
+    "hearing_left_1",
+    "hearing_right_1",
+    "urine_protein_level_1"
+  ],
+  "n_splits": 5,
+  "model": "MLPClassifier_default"
+}

@@ -1,0 +1,46 @@
+{
+  "cv_accuracy_mean": 0.746032940031369,
+  "cv_accuracy_folds": [
+    0.744136460554371,
+    0.7460442150151498,
+    0.7423409269442263,
+    0.7554433221099888,
+    0.7421997755331089
+  ],
+  "cv_f1_mean": 0.67412612444231,
+  "cv_f1_folds": [
+    0.6719424460431654,
+    0.6740602045225407,
+    0.6681121711477306,
+    0.684705541889741,
+    0.6718102586083726
+  ],
+  "features_used": [
+    "sex_1",
+    "hemoglobin_level_1",
+    "height_cm_1",
+    "weight_kg_1",
+    "triglycerides_1",
+    "ggt_enzyme_level_1",
+    "serum_creatinine_1",
+    "waist_circumference_cm_1",
+    "hdl_cholesterol_1",
+    "age_group_1",
+    "bp_diastolic_1",
+    "dental_cavity_status_1",
+    "fasting_glucose_1",
+    "tartar_presence_1",
+    "alt_enzyme_level_1",
+    "bp_systolic_1",
+    "vision_right_1",
+    "vision_left_1",
+    "ast_enzyme_level_1",
+    "ldl_cholesterol_1",
+    "total_cholesterol_1",
+    "hearing_left_1",
+    "hearing_right_1",
+    "urine_protein_level_1"
+  ],
+  "n_splits": 5,
+  "model": "LinearSVC_default"
+}
